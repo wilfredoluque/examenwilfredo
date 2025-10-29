@@ -1,0 +1,20 @@
+body { font-family: system-ui, Arial, sans-serif; margin: 0; background:#fafafa; color:#222; }
+header { display:flex; align-items:center; justify-content:space-between; gap:1rem;
+        padding:1rem 1.25rem; background:#111; color:#fff; }
+header a { color:#fff; text-decoration:none; margin-left:.75rem; }
+main { max-width: 900px; margin: 1.25rem auto; padding: 0 1rem; }
+h1 a { color: #fff; text-decoration: none; }
+.task-list { list-style: none; padding: 0; display: grid; gap: 1rem; }
+.task-card { background: #fff; border: 1px solid #ddd; border-radius: 10px; padding: 1rem; }
+.meta { color: #666; font-size: 0.9rem; }
+.form { display: grid; gap: 0.75rem; max-width: 520px; }
+.form input, .form textarea { width: 100%; padding: .6rem .7rem; border: 1px solid #ccc; border-radius: 8px; }
+button, .btn { padding: .6rem .9rem; border-radius: 8px; border: 1px solid #222; background: #111; color:#fff; cursor:pointer; text-decoration:none; }
+.btn.danger { background:#b00020; border-color:#b00020; }
+.flashes { list-style:none; padding:0; margin-bottom:1rem; }
+.flash { padding:.6rem .8rem; border-radius:8px; }
+.flash.success { background:#e6ffed; border:1px solid #2ecc71; }
+.flash.warning { background:#fff8e6; border:1px solid #f39c12; }
+.flash.danger { background:#ffecec; border:1px solid #e74c3c; }
+.flash.info { background:#e8f4ff; border:1px solid #3498db; }
+footer { text-align:center; color:#666; padding:1rem 0 2rem; }
